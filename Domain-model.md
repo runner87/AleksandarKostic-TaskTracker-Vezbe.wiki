@@ -1,0 +1,1 @@
+Ovde opisujemo TaskItem.cs klasu
